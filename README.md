@@ -1,40 +1,36 @@
-<h1 align="center">Hey, I'm Orest 👋</h1>
+# Hey, I'm Orest
 
-<p align="center"><strong>Engineering Manager at <a href="https://ablefy.io">ablefy</a></strong> · Lviv, Ukraine<br/>
-Turning AI enthusiasm into engineering capability.</p>
+**Engineering Manager / Tech Lead / AI Full Stack Engineer** · Lviv, Ukraine
 
-### :man_technologist: About me
+15 years in software, and I still ship code. I lead two product teams at [ablefy](https://ablefy.io), a commerce and payments platform with EUR 2B+ processed for 80K+ sellers. I joined as a tech lead and grew into the EM role.
 
-10+ years building for the web: a decade hands-on as a full-stack JavaScript/TypeScript engineer, then Tech Lead, now running two product teams (14
-engineers) at ablefy, where 80K+ creators have processed EUR 2B+ in revenue.
+These days most of my building is AI: agents, RAG and document extraction in TypeScript and Python. My rule: the model extracts and suggests, code validates and decides. If the data isn't there, the system says "not found".
 
-- **MAC**: checkout and monetisation engine. Payments, pricing, partner API, KYC/KYB.
-- **Foroom**: greenfield community product I took from mid-project handover to public launch.
+### What I've shipped
 
-### :robot: What I'm into right now
+- **Agent delivery pipeline.** 16 specialist agents take an idea through PRD, spec, implementation and verification to a PR. Humans sign off on the plan, DB changes and merge. Median lead time went from 35h to 6.8h, deploys from 5 to 27 a week.
+- **[foroom](https://foroom.ai).** Took over a stalled community product after its lead left and got it to public launch in 7 weeks, hands-on, while still running my other team.
+- **Payments plumbing.** Partner API with OAuth 2.0 / OIDC, KYC/KYB, and a paid-access sync that survives lost, duplicate and out-of-order webhooks.
 
-- **Agent harnesses, not just AI tools.** Built the five-phase harness my team ships production code through (triage, spec, implement, verify,
-memory), with human gates at every step. Median lead time went from 35h to 6.8h.
-- **Spec-Driven Development** and AI agents in CI: schema gates, PR hygiene, Sentry-to-fix-PR automation.
-- Claude Code, subagents, skills, hooks, MCP servers.
+### Public code
 
-### :hammer_and_wrench: Stack
+- **[tutor-diary-rag](https://github.com/qetr1ck-op/tutor-diary-rag)**: RAG and an agent over a handwritten tutor diary. OCR, hybrid search with rerank, a source for every claim. recall@5 of 0.93, against 0.27 for vector search alone.
+- **[structured-extraction-service](https://github.com/qetr1ck-op/structured-extraction-service)**: messy Ukrainian notes to validated JSON. 0.89 average accuracy, 100% valid JSON, about $0.18 per 1K docs. Benchmarked against local models.
 
-- **Languages:** TypeScript, JavaScript
+### How I lead
+
+- Decisions in writing: 15+ decision records, each linked to its PR.
+- Hiring end to end: scorecards, interview loops, 30/60/90 onboarding.
+- Audits that turn into work: 65 findings on money logic in the frontend became 84 tickets across 6 teams.
+
+### Stack
+
+- **AI:** Anthropic and OpenAI APIs, Vercel AI SDK, MCP, Claude Code, hybrid RAG, evals in CI
+- **Backend:** Node.js, TypeScript, NestJS, tRPC, Prisma, Python, FastAPI
 - **Frontend:** React, Next.js, Angular
-- **Backend:** Node.js, NestJS, Express, tRPC, GraphQL
-- **Data:** PostgreSQL, Prisma, MongoDB, Redis
-- **Cloud:** AWS, GCP, Vercel, Firebase
-- **Testing:** Playwright, Cypress, Jest, React Testing Library, k6
-- **AI:** Claude Code, Anthropic / OpenAI APIs, Vercel AI SDK, MCP
+- **Data and infra:** Postgres (+ pgvector), Redis, Inngest, AWS (Solutions Architect Associate, AI Practitioner), Vercel
+- **Quality:** Playwright, Cypress, Vitest, k6, Sentry, OpenTelemetry
 
-### :email: Connect
+### Connect
 
-[LinkedIn](https://www.linkedin.com/in/orestprystayko) · [X](https://x.com/oprystaiko) · [Email](mailto:orestprustayko@gmail.com) ·
-[Codewars](https://www.codewars.com/users/qetr1ck-op)
-
-### :bar_chart: Stats
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=qetr1ck-op&theme=onedark&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=qetr1ck-op&layout=compact&theme=onedark)](https://github.com/anuraghazra/github-readme-stats)
+[LinkedIn](https://www.linkedin.com/in/orestprystayko) · [X](https://x.com/oprystaiko) · [Email](mailto:orestprustayko@gmail.com)
