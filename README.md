@@ -25,11 +25,14 @@ These days most of my building is AI: agents, RAG and document extraction in Typ
 
 ### Stack
 
-- **AI:** Anthropic and OpenAI APIs, Vercel AI SDK, MCP, Claude Code, hybrid RAG, evals in CI
+- **AI engineering:** agents and tool calling, Mastra, MCP servers, Anthropic and OpenAI APIs, Vercel AI SDK, OpenRouter, Ollama (local models), structured output (Pydantic, Zod), Claude Code
+- **RAG:** hybrid search (BM25 + vectors, RRF), reranking, embeddings, Qdrant, pgvector, OCR and document ingestion
+- **Evals and safety:** golden sets, calibrated LLM judges, eval gates in CI, prompt-injection guardrails, PII masking, token and cost budgets
 - **Backend:** Node.js, TypeScript, NestJS, tRPC, Prisma, Python, FastAPI
-- **Frontend:** React, Next.js, Angular
-- **Data and infra:** Postgres (+ pgvector), Redis, Inngest, AWS (Solutions Architect Associate, AI Practitioner), Vercel
-- **Quality:** Playwright, Cypress, Vitest, k6, Sentry, OpenTelemetry
+- **Frontend:** React, Next.js, Angular, Vue
+- **Data and infra:** Postgres, Redis, Inngest, Docker, AWS (Solutions Architect Associate, AI Practitioner), Vercel
+- **Observability:** OpenTelemetry, Sentry, Prometheus metrics, LLM tracing (tokens, cost, latency), alerting
+- **Testing:** Playwright, Cypress, Vitest, k6
 
 ### Connect
 
